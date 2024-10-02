@@ -32,5 +32,6 @@ Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.c
 ### Guidelines
 
 - **Time Zones**: We publish the meeting time in UTC to avoid any confusion related to Daylight Saving Time (DST) changes.
+- **Recordings**: If you are unable to attend due to time zone differences, we will record the sessions and find a way to make the recording available to everyone.
 
 We look forward to your participation and contributions!
