@@ -32,6 +32,5 @@ Join the meeting via our **[online conference platform]** (platform’s URL).
 ### Guidelines
 
 - **Time Zones**: We publish the meeting time in UTC to avoid any confusion related to Daylight Saving Time (DST) changes.
-- **Recordings**: If you can't attend due to time zone differences, we record all sessions and will post the recording in the **[meeting archive]** (replace with the archive link).
 
 We look forward to your participation and contributions!
