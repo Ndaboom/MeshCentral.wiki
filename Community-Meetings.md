@@ -21,7 +21,7 @@ You can confirm the local time for your city using this link:
 
 ### Meeting Link
 
-Join the meeting via our **[online conference platform]** (platform’s URL).
+Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.coeus.ca/meshcentral-community-meeting)).
 
 ### Agenda
 
