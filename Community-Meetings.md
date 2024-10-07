@@ -11,7 +11,7 @@ We plan to hold a monthly meeting for the Meshcentral community to discuss proje
 
 **Please note:** Your local time might change due to daylight saving time (DST). The meeting time in **UTC remains fixed**. 
 
-Here are some local times for the meeting scheduled at **2:00 PM UTC**. While the UTC time remains fixed, local times may vary due to daylight saving time (DST):
+Here are some local times for the meeting scheduled at **2:00 PM UTC**, which might change with DST:
 
 - Los Angeles: 7:00 AM (Pacific Daylight Time) / 6:00 AM (Pacific Standard Time)
 - New York: 10:00 AM (Eastern Daylight Time) / 9:00 AM (Eastern Standard Time)
