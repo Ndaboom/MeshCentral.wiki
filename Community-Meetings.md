@@ -6,7 +6,7 @@ We plan to hold a monthly meeting for the Meshcentral community to discuss proje
 
 ### Meeting Schedule
 
-- **Date**: Last 4th Thursday of each month
+- **Date**: Every 4th Thursday of each month.
 - **Time**: 14:00 UTC
 
 **Please note:** Your local time might change due to daylight saving time (DST). The meeting time in **UTC remains fixed**. 
