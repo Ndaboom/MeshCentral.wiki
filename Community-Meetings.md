@@ -9,8 +9,35 @@ We plan to hold a monthly meeting for the Meshcentral community to discuss proje
 - **Date**: Last 4th Thursday of each month
 - **Time**: 14:00 UTC
 
-You can confirm the local time for your city using this link:
+**Please note:** Your local time might change due to daylight saving time (DST). The meeting time in **UTC remains fixed**. 
+
+Here are some local times for the meeting scheduled at **2:00 PM UTC**. While the UTC time remains fixed, local times may vary due to daylight saving time (DST):
+
+- Los Angeles: 7:00 AM (Pacific Daylight Time) / 6:00 AM (Pacific Standard Time)
+- New York: 10:00 AM (Eastern Daylight Time) / 9:00 AM (Eastern Standard Time)
+- London: 3:00 PM (British Summer Time) / 2:00 PM (Greenwich Mean Time)
+- Paris/Berlin: 4:00 PM (Central European Summer Time) / 3:00 PM (Central European Time)
+- Cape Town: 4:00 PM (South Africa Standard Time)
+- Tokyo: 11:00 PM (Japan Standard Time)
+- Mumbai: 7:30 PM (India Standard Time)
+
+Use the following link to check your local time for the meeting:
+
 [Check your local time](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20241031T1400).
+
+**Tip:** You can adjust the time and date in the URL above to align with future meetings or different time zones. Simply update the `iso` part of the URL.
+
+For example, to check a meeting on **November 15, 2024, at 3:00 PM UTC**, change the URL to:
+
+`https://www.timeanddate.com/worldclock/fixedtime.html?iso=20241115T1500`.
+
+- The format is `YYYYMMDDTHHMM`, where:
+  - `YYYY` is the year
+  - `MM` is the month
+  - `DD` is the day
+  - `T` stands for time
+  - `HH` is the hour in 24-hour format (UTC)
+  - `MM` is the minutes
 
 ### Meeting Link
 
